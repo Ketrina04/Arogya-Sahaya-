@@ -1,0 +1,3 @@
+-keep class com.mindmatrix.arogyaSahaya.data.model.** { *; }
+-keep class com.google.ai.** { *; }
+-keep class com.github.mikephil.** { *; }
